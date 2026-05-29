@@ -1,0 +1,31 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Environment & secrets
+.env
+.env.*
+
+# Data — keep data out of git
+data/
+*.csv
+*.parquet
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Tooling caches
+.ruff_cache/
+
+# Local model weights (large; never commit)
+*.gguf
+*.pt
+*.pth
+*.safetensors
